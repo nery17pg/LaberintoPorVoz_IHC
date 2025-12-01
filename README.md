@@ -88,6 +88,3 @@ By ensuring information is **never presented in only one modality**, the game be
 
 ## 👤 **Author**
 Created by **Nereyda Pérez for the *Human–Computer Interaction* course.
-
-
-Si quieres, te hago también una **versión en español**, o te genero **imágenes para el tutorial**, o incluso un **README con badges y diseño fancy de GitHub**.
