@@ -1,14 +1,14 @@
-# 🟫 **The Capibara of 8 — Voice-Controlled Maze Game**
+# **The Capibara of 8 — Voice-Controlled Maze Game**
 *A Python project for the Human–Computer Interaction (HCI) course*
 
-## 🎮 **Overview**
+## **Overview**
 **The Capibara of 8** is a voice-controlled maze game developed in Python using `pygame`, `speech_recognition`, and multithreading.
 Players guide a capybara through a maze using simple voice commands such as **“Arriba”, “Abajo”, “Izquierda”, “Derecha”**, and **“Iniciar”**.
 
 The project applies key **Human–Computer Interaction (HCI)** principles, focusing on cognitive load reduction, multimodal feedback, and accessible interaction.
 The goal is to create a game that players of different reading speeds, abilities, and preferences can enjoy without time pressure or information overload.
 
-## 🧩 **Main Features**
+## **Main Features**
 * Voice-controlled movement using SpeechRecognition
 * Step-by-step tutorial with images and icons
 * Player-controlled pace (no text automatically disappears)
@@ -18,7 +18,7 @@ The goal is to create a game that players of different reading speeds, abilities
 * No time limits during tutorial or instructions
 * Safe and calm pacing designed for cognitive accessibility
 
-## 🛠 **Technologies Used**
+## **Technologies Used**
 The project was built using:
 ```python
 import pygame
@@ -29,7 +29,7 @@ import sys
 import queue
 ```
 
-## 📦 **Installation**
+## **Installation**
 Before running the game, install the required packages:
 ```bash
 pip install pygame speechrecognition pyaudio
@@ -37,13 +37,13 @@ pip install pygame speechrecognition pyaudio
 > Note: On Windows, `pyaudio` may require installing a wheel file if the default installation fails.
 ---
 
-## 🚀 **How to Run**
+## **How to Run**
 ```bash
 python main.py
 ```
 (Replace `main.py` with the actual name of your game file.)
 
-## 🧠 **HCI Guidelines Applied**
+## **HCI Guidelines Applied**
 ### **1. Giving players full control over the pace of information**
 *(Cognitive / Thinking)*
 Many games advance text automatically, causing players to miss instructions.
@@ -78,7 +78,7 @@ This multimodal design decreases cognitive load, improves comprehension, and sup
 By ensuring information is **never presented in only one modality**, the game becomes more intuitive, accessible, and friendly to a wider audience.
 ---
 
-## 🐾 **Gameplay Summary**
+## **Gameplay Summary**
 1. Tutorial shows icons + text + verbal prompts.
 2. Player says **“Empezar”** to start.
 3. Player says **“Siguiente”** to continue.
@@ -86,5 +86,5 @@ By ensuring information is **never presented in only one modality**, the game be
 5. The capybara moves one step at a time based on voice commands.
 6. The player reaches the goal at their own pace.
 
-## 👤 **Author**
+## **Author**
 Created by **Nereyda Pérez for the *Human–Computer Interaction* course.
